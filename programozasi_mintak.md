@@ -1,4 +1,4 @@
-# Tételek rövidített formája / Tétel Sablon
+# Programozási minták / Tételek rövidített formája
 
 ## Összegzés
 
